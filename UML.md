@@ -1,6 +1,7 @@
 ![](https://github.com/FDSMPS/FDSMPS-android/blob/master/UMLDiagram.png)
 
-```@startuml
+```
+@startuml
 
 title Face Detection System to Monitor Property Security
 
@@ -66,4 +67,5 @@ Person "1" *-up- "many" UserSettings
 Location "1" *-up- "many" UserSettings
 User "1" *-up- "many" Notification
 
-@enduml```
+@enduml
+```
