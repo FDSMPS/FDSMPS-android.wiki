@@ -1,8 +1,8 @@
-*v. 2.0 Draft*
+**v. 2.0 Draft**
 
 ![](images/UML-updated.png)
 
-*v. 1.0 Draft*
+**v. 1.0 Draft**
 
 ![](https://github.com/FDSMPS/FDSMPS-android/blob/master/UMLDiagram.png)
 
