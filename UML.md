@@ -1,8 +1,8 @@
-Version 2.0 Draft
+*v. 2.0 Draft*
 
-![](https://github.com/FDSMPS/FDSMPS-android/blob/master/UMLDiagram.png)
+![](images/UML-updated.png)
 
-Version 1.0 Draft
+*v. 1.0 Draft*
 
 ![](https://github.com/FDSMPS/FDSMPS-android/blob/master/UMLDiagram.png)
 
