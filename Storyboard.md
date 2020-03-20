@@ -1,6 +1,6 @@
 **v. 3.0 FINAL**
 
-![](images/Storyboard_v._3.0_FINAL.PNG)
+![](images/Storyboard_v._3.0_FINAL.png)
 
 **v. 3.0 Draft**
 
